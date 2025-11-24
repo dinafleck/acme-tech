@@ -21,10 +21,10 @@ public class TecnologiaEntity {
 
     private double valorBase;
 
-    // armazenado em kg
+
     private double peso;
 
-    // armazenado em °C
+
     private double temperatura;
 
     @ManyToOne
