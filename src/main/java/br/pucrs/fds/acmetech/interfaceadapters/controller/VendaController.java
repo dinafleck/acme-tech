@@ -54,9 +54,10 @@ public class VendaController {
     }
 
     @DeleteMapping("/{num}")
-    public ResponseEntity<Boolean> remover(@PathVariable long num) {
-       return ResponseEntity.ok().build();
-    }
+public ResponseEntity<Void> remover(@PathVariable long num) {
+    removerVendaUseCase.executar(num);
+    return ResponseEntity.ok().build();
+}
 
     @GetMapping("/{tecnologiaId}/{compradorId}/valor")
     public ResponseEntity<Double> calcularValor(@PathVariable Long tecnologiaId, @PathVariable Long compradorId) {

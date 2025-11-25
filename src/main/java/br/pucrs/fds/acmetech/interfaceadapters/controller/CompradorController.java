@@ -52,8 +52,8 @@ return ResponseEntity.ok(CompradorDtoMapper.toDto(comprador));
 
 @PutMapping
 public ResponseEntity<Boolean> atualizar(@RequestBody CompradorDTO dto) {
-Comprador comprador = CompradorDtoMapper.toDomain(dto);
-return ResponseEntity.ok(atualizarCompradorUseCase.executar(comprador));
+    Comprador comprador = CompradorDtoMapper.toDomain(dto);
+    return ResponseEntity.ok(atualizarCompradorUseCase.executar(dto.getCod(), comprador));
 }
 
 
